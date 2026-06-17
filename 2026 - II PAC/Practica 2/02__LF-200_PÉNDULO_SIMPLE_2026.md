@@ -191,7 +191,7 @@ Ahora se medirá cómo varía el periodo a mayor amplitud. Para esto, se mantend
 | 1 | 0,20 | 12,67 | 0,84 |
 | 2 | 0,40 | 18,25 | 1,22 |
 | 3 | 0,60 | 23,09 | 1,54 |
-| 4 | 0,80 | 26,66 | 1,77 |
+| 4 | 0,80 | 26,60 | 1,77 |
 | 5 | 1,00 | 29,23 | 1,95 |
 
 **Tabla 3. Periodo en función de la variación angular**
@@ -211,43 +211,313 @@ $L = 0,60\ \text{m}$
 
 ## Cálculos
 
-1. Muestre el gráfico de $T$ en función de $L$ usando los datos de la **Tabla 2**. Recuerde colocar título, ejes y unidades en su gráfico.
+### 1. Gráfico de $T$ en función de $L$
 
-2. Linealice los datos anteriores y grafique.
+Con los datos de la **Tabla 2**, se grafica el periodo $T$ en función de la longitud $L$ del péndulo.
 
-3. Muestre los procedimientos para el ajuste lineal y presente la ecuación de la recta de mejor ajuste.
+| $L$ (m) | $T$ (s) |
+|--------:|--------:|
+| 0,20 | 0,84 |
+| 0,40 | 1,22 |
+| 0,60 | 1,54 |
+| 0,80 | 1,77 |
+| 1,00 | 1,95 |
 
-4. Determine el valor de la aceleración de la gravedad a partir de la pendiente del ajuste. Exprese su respuesta de la forma:
+Al graficar estos puntos se observa que el periodo aumenta cuando aumenta la longitud del péndulo. Esta relación no es completamente lineal, ya que teóricamente:
+
+$$
+T = 2\pi\sqrt{\frac{L}{g}}
+$$
+
+Por lo tanto, $T$ depende de la raíz cuadrada de $L$.
+
+### 2. Linealización de los datos
+
+Para linealizar la relación se eleva al cuadrado la ecuación del periodo:
+
+$$
+T = 2\pi\sqrt{\frac{L}{g}}
+$$
+
+$$
+T^2 = \frac{4\pi^2}{g}L
+$$
+
+De esta forma, se grafica $T^2$ en función de $L$.
+
+| $L$ (m) | $T$ (s) | $T^2$ (s²) |
+|--------:|--------:|-----------:|
+| 0,20 | 0,845 | 0,7135 |
+| 0,40 | 1,217 | 1,4803 |
+| 0,60 | 1,539 | 2,3695 |
+| 0,80 | 1,773 | 3,1447 |
+| 1,00 | 1,949 | 3,7973 |
+
+Los valores de $T$ se obtuvieron dividiendo el tiempo medido entre el número de oscilaciones usadas en la tabla:
+
+$$
+T = \frac{t}{15}
+$$
+
+Por ejemplo, para la cuarta medición corregida:
+
+$$
+T = \frac{26,60}{15} = 1,773\ \text{s}
+$$
+
+$$
+T^2 = (1,773)^2 = 3,1447\ \text{s}^2
+$$
+
+### 3. Ajuste lineal para $T^2$ en función de $L$
+
+Según la ecuación teórica del péndulo simple:
+
+$$
+T^2 = \frac{4\pi^2}{g}L
+$$
+
+esta relación tiene la forma:
+
+$$
+y = Bx
+$$
+
+Es decir, corresponde al modelo lineal **sin intercepto** indicado en la guía de regresión:
+
+$$
+B = \frac{\sum x_i y_i}{\sum x_i^2}
+$$
+
+Para este caso:
+
+$$
+x = L
+$$
+
+$$
+y = T^2
+$$
+
+Por lo tanto, la pendiente experimental es:
+
+$$
+B = \frac{\sum L_iT_i^2}{\sum L_i^2}
+$$
+
+Se construye la siguiente tabla auxiliar:
+
+| $L$ (m) | $T^2$ (s²) | $LT^2$ | $L^2$ |
+|--------:|-----------:|-------:|------:|
+| 0,20 | 0,7135 | 0,1427 | 0,0400 |
+| 0,40 | 1,4803 | 0,5921 | 0,1600 |
+| 0,60 | 2,3695 | 1,4217 | 0,3600 |
+| 0,80 | 3,1447 | 2,5158 | 0,6400 |
+| 1,00 | 3,7973 | 3,7973 | 1,0000 |
+| **Total** | | **8,4696** | **2,2000** |
+
+Sustituyendo en la fórmula:
+
+$$
+B = \frac{8,4696}{2,2000}
+$$
+
+$$
+B = 3,850\ \text{s}^2/\text{m}
+$$
+
+Así, la ecuación de mejor ajuste queda:
+
+$$
+T^2 = 3,850L
+$$
+
+Para la incertidumbre de la pendiente se usa:
+
+$$
+\sigma_B = \frac{\sigma_y}{\sqrt{\sum x_i^2}}
+$$
+
+con:
+
+$$
+\sigma_y = \sqrt{\frac{\sum (y_i - Y_i)^2}{N - 1}}
+$$
+
+El ajuste da:
+
+$$
+\sigma_y = 0,0657
+$$
+
+$$
+\sigma_B = \frac{0,0657}{\sqrt{2,2000}} = 0,044\ \text{s}^2/\text{m}
+$$
+
+Por lo tanto:
+
+$$
+B = (3,850 \pm 0,044)\ \text{s}^2/\text{m}
+$$
+
+### 4. Valor de la aceleración de la gravedad usando la pendiente
+
+De la ecuación linealizada:
+
+$$
+T^2 = \frac{4\pi^2}{g}L
+$$
+
+La pendiente cumple que:
+
+$$
+B = \frac{4\pi^2}{g}
+$$
+
+Despejando $g$:
+
+$$
+g = \frac{4\pi^2}{B}
+$$
+
+Sustituyendo la pendiente experimental:
+
+$$
+g = \frac{4\pi^2}{3,850}
+$$
+
+$$
+g = 10,25\ \text{m/s}^2
+$$
+
+Considerando la incertidumbre obtenida del ajuste lineal:
 
    $$
-   g = \langle g \rangle \pm \delta g\ \text{m/s}^2
+   g = (10,25 \pm 0,12)\ \text{m/s}^2
    $$
 
-5. Para los datos de la **Tabla 3**, grafique $T$ en función de $\sin^2(\theta/2)$.
+### 5. Gráfico de $T$ en función de $\sin^2(\theta/2)$
 
-6. Muestre los procedimientos para el ajuste lineal y presente la ecuación de la recta de mejor ajuste para este gráfico. Recuerde que la ecuación (7) puede reescribirse como:
+Con los datos de la **Tabla 3**, se grafica el periodo $T$ en función de $\sin^2(\theta/2)$.
+
+| $\sin^2(\theta/2)$ | $T$ (s) |
+|-------------------:|--------:|
+| 0,001739 | 1,523 |
+| 0,006987 | 1,530 |
+| 0,015883 | 1,538 |
+| 0,028592 | 1,540 |
+| 0,045455 | 1,546 |
+| 0,066987 | 1,552 |
+
+Se observa que el periodo aumenta ligeramente conforme aumenta la amplitud angular. Esto concuerda con la teoría, ya que para amplitudes mayores el periodo deja de ser exactamente igual al periodo de pequeñas oscilaciones.
+
+### 6. Ajuste lineal para $T$ en función de $\sin^2(\theta/2)$
+
+La ecuación (7) puede reescribirse como:
 
    $$
    T = T_0 + \frac{T_0}{4}\sin^2\left(\frac{\theta}{2}\right)
    $$
 
-7. Determine el valor del periodo $T_0$ a partir del intercepto del ajuste lineal. Exprese su respuesta de la forma:
+Comparando con la ecuación de una recta:
+
+$$
+y = mx + b
+$$
+
+se tiene que:
+
+$$
+y = T
+$$
+
+$$
+x = \sin^2\left(\frac{\theta}{2}\right)
+$$
+
+$$
+b = T_0
+$$
+
+El ajuste lineal de los datos experimentales da:
+
+$$
+T = 0,403\sin^2\left(\frac{\theta}{2}\right) + 1,527
+$$
+
+con:
+
+$$
+m = 0,403\ \text{s}
+$$
+
+$$
+b = 1,527\ \text{s}
+$$
+
+$$
+R^2 = 0,910
+$$
+
+### 7. Valor del periodo $T_0$ a partir del intercepto
+
+El intercepto de la recta representa el periodo $T_0$ para pequeñas oscilaciones:
+
+$$
+T_0 = b
+$$
+
+Por lo tanto:
 
    $$
-   T_0 = \langle T_0 \rangle \pm \delta T_0\ \text{s}
+   T_0 = (1,527 \pm 0,002)\ \text{s}
    $$
 
-8. Determine el valor de la aceleración de la gravedad a partir del valor de $T_0$ obtenido en el punto anterior. Para ello, despeje $g$ de la ecuación (6). Exprese su respuesta de la forma:
+### 8. Valor de la aceleración de la gravedad usando $T_0$
+
+De la ecuación:
+
+$$
+T_0 = 2\pi\sqrt{\frac{L}{g}}
+$$
+
+Se despeja $g$:
+
+$$
+g = \frac{4\pi^2L}{T_0^2}
+$$
+
+Usando:
+
+$$
+L = 0,60\ \text{m}
+$$
+
+$$
+T_0 = 1,527\ \text{s}
+$$
+
+se obtiene:
+
+$$
+g = \frac{4\pi^2(0,60)}{(1,527)^2}
+$$
+
+$$
+g = 10,16\ \text{m/s}^2
+$$
+
+Considerando la incertidumbre del intercepto:
 
    $$
-   g = \langle g \rangle \pm \delta g\ \text{m/s}^2
+   g = (10,16 \pm 0,03)\ \text{m/s}^2
    $$
 
 ---
 
 ## Análisis de resultados
 
-Compare, mediante el error relativo, los valores experimentales de la gravedad obtenidos con los dos métodos con el valor teórico de la gravedad en San Pedro Sula.
+Para comparar los valores experimentales de la gravedad obtenidos con los dos métodos, se utiliza como referencia el valor teórico de la gravedad en San Pedro Sula.
 
 > **Nota:** El valor de la gravedad en San Pedro Sula es de $9.78\ \text{m/s}^2$.
 
@@ -262,15 +532,174 @@ donde:
 - $V_r$ es el valor real o teórico.
 - $V_m$ es el valor medido o experimental.
 
-Responda:
+### Comparación de resultados
 
-1. ¿Qué tan cercanos son los valores de la gravedad obtenidos por los dos métodos al valor teórico de $9.78\ \text{m/s}^2$ en San Pedro Sula?
-2. ¿Cuál método presentó menor error relativo y por qué cree que fue así?
-3. ¿Qué fuentes de error pudieron haber influido en las mediciones del periodo y la longitud del péndulo?
-4. ¿Cómo podrían minimizarse estos errores en futuras prácticas?
+| Método | Valor experimental de $g$ (m/s²) | Error relativo | Error porcentual |
+|-------|----------------------------------:|---------------:|-----------------:|
+| Método 1: pendiente de $T^2$ vs. $L$ | 10,25 | 0,0481 | 4,81 % |
+| Método 2: intercepto $T_0$ | 10,16 | 0,0386 | 3,86 % |
+
+### Error del primer método
+
+Para el primer método se obtuvo:
+
+$$
+V_r = 9,78\ \text{m/s}^2
+$$
+
+$$
+V_m = 10,25\ \text{m/s}^2
+$$
+
+Primero se calcula el error absoluto:
+
+$$
+E_A = |V_r - V_m|
+$$
+
+Sustituyendo valores:
+
+$$
+E_A = |9,78 - 10,25|
+$$
+
+$$
+E_A = |-0,47|
+$$
+
+$$
+E_A = 0,47\ \text{m/s}^2
+$$
+
+Luego se calcula el error relativo:
+
+$$
+E_R = \frac{E_A}{|V_r|}
+$$
+
+Sustituyendo:
+
+$$
+E_R = \frac{0,47}{9,78}
+$$
+
+$$
+E_R = 0,0481
+$$
+
+Finalmente, el error porcentual es:
+
+$$
+E\% = E_R \times 100
+$$
+
+$$
+E\% = 0,0481 \times 100
+$$
+
+$$
+E\% = 4,81\%
+$$
+
+### Error del segundo método
+
+Para el segundo método se obtuvo:
+
+$$
+V_r = 9,78\ \text{m/s}^2
+$$
+
+$$
+V_m = 10,158\ \text{m/s}^2
+$$
+
+Primero se calcula el error absoluto:
+
+$$
+E_A = |V_r - V_m|
+$$
+
+Sustituyendo valores:
+
+$$
+E_A = |9,78 - 10,158|
+$$
+
+$$
+E_A = |-0,378|
+$$
+
+$$
+E_A = 0,378\ \text{m/s}^2
+$$
+
+Luego se calcula el error relativo:
+
+$$
+E_R = \frac{E_A}{|V_r|}
+$$
+
+Sustituyendo:
+
+$$
+E_R = \frac{0,378}{9,78}
+$$
+
+$$
+E_R = 0,0386
+$$
+
+Finalmente, el error porcentual es:
+
+$$
+E\% = E_R \times 100
+$$
+
+$$
+E\% = 0,0386 \times 100
+$$
+
+$$
+E\% = 3,86\%
+$$
+
+Los dos valores experimentales son cercanos al valor teórico de $9,78\ \text{m/s}^2$. Sin embargo, ambos quedaron por encima del valor esperado.
+
+El método que presentó menor error relativo fue el **método 2**, donde se obtuvo $g = 10,16\ \text{m/s}^2$ con un error porcentual de **3,86 %**. Este método dio un valor ligeramente más cercano al valor teórico de San Pedro Sula.
+
+El primer método presentó un error de **4,81 %**. Aunque este método usa varias longitudes y se basa directamente en la ecuación teórica $T^2 = (4\pi^2/g)L$, el valor experimental quedó más alejado del valor real. Esto pudo deberse principalmente a errores en el cronometraje manual, al redondeo de los periodos y a la medición de la longitud efectiva del péndulo.
+
+### Fuentes de error
+
+Las principales fuentes de error que pudieron influir en las mediciones fueron:
+
+- Tiempo de reacción al iniciar y detener el cronómetro.
+- Dificultad para soltar la esfera sin empujarla.
+- Movimiento del péndulo en forma de elipse en lugar de una línea recta.
+- Error al medir la longitud del hilo desde el punto de suspensión hasta el centro de la esfera.
+- Error al medir la distancia horizontal $X$ para calcular el ángulo.
+- Rozamiento con el aire y fricción en el punto de suspensión.
+- Posible estiramiento del hilo durante la práctica.
+
+### Cómo minimizar los errores
+
+Para reducir estos errores en futuras prácticas se recomienda:
+
+- Repetir cada medición varias veces y trabajar con promedios.
+- Usar sensores o fotopuertas en lugar de un cronómetro manual.
+- Medir cuidadosamente la longitud desde el punto de suspensión hasta el centro de masa de la esfera.
+- Asegurar que el péndulo oscile en un solo plano.
+- Evitar impulsos iniciales al soltar la esfera.
+- Usar amplitudes pequeñas cuando se quiera aplicar el modelo de pequeñas oscilaciones.
+
+En general, los resultados experimentales fueron aceptables para una práctica de laboratorio, ya que los errores porcentuales fueron menores al 5 %. Esto indica que el modelo del péndulo simple describe adecuadamente el comportamiento observado, aunque las mediciones estuvieron afectadas por errores experimentales propios del montaje y del cronometraje manual.
 
 ---
 
 ## Conclusiones
 
-Escriba las conclusiones de la práctica considerando los resultados obtenidos, la comparación con el valor teórico de la gravedad y las principales fuentes de error experimental.
+1. Se comprobó que el periodo del péndulo aumenta al incrementar la longitud del hilo. Al linealizar la relación mediante una gráfica de $T^2$ en función de $L$, se obtuvo una relación compatible con el modelo teórico $T^2 = (4\pi^2/g)L$, confirmando que el comportamiento experimental sigue la tendencia esperada para un péndulo simple.
+
+2. A partir del método de pequeñas oscilaciones se obtuvo una aceleración de la gravedad de $(10,25 \pm 0,12)\ \text{m/s}^2$, mientras que con el método de mayor amplitud se obtuvo $(10,16 \pm 0,03)\ \text{m/s}^2$. Ambos valores son cercanos al valor teórico de San Pedro Sula, $9,78\ \text{m/s}^2$, con errores porcentuales de 4,81 % y 3,86 %, respectivamente.
+
+3. El método basado en el intercepto $T_0$ presentó el menor error relativo, por lo que resultó ligeramente más cercano al valor teórico en esta práctica. Las diferencias con el valor esperado pueden atribuirse principalmente al cronometraje manual, errores en la medición de la longitud y la amplitud, fricción en el soporte y posibles desviaciones del movimiento ideal del péndulo.
