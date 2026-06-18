@@ -797,10 +797,10 @@ Finalmente, el error porcentual es:
 $$
 E\% = 0,0306 \times 100=3,06\%
 $$
+
 ### Error del segundo método
 
 Para el segundo método se obtuvo:
-
 $$
 V_r = 9,78\ \text{m/s}^2
 $$
@@ -808,94 +808,36 @@ $$
 $$
 V_m = 9,89\ \text{m/s}^2
 $$
-
-Primero se calcula el error absoluto:
-
-$$
-E_A = |V_r - V_m|
-$$
-
-Sustituyendo valores:
+Error relativo:
 
 $$
-E_A = |9,78 - 9,89|
-$$
-
-$$
-E_A = |-0,11|
-$$
-
-$$
-E_A = 0,11\ \text{m/s}^2
-$$
-
-Luego se calcula el error relativo:
-
-$$
-E_R = \frac{E_A}{|V_r|}
-$$
-
-Sustituyendo:
-
-$$
-E_R = \frac{0,11}{9,78}
-$$
-
-$$
-E_R = 0,0108
+E_R = \frac{|9,78 - 9,89|}{|9,78|}=0,0108
 $$
 
 Finalmente, el error porcentual es:
 
 $$
-E\% = E_R \times 100
+E\% = 0,0108 \times 100=1,08\%
 $$
 
-$$
-E\% = 0,0108 \times 100
-$$
+### ¿Qué tan cercanos son los valores de la gravedad obtenidos por los dos métodos al valor teórico de 9.78 m/s2 en San Pedro Sula? ¿Cuál método presentó menor error relativo y por qué crees que fue así?
 
-$$
-E\% = 1,08\%
-$$
+Los dos valores fueron cercanos al valor teórico. El primer método dio $10,08\ \text{m/s}^2$ con un error de $3,06\%$, mientras que el segundo dio $9,89\ \text{m/s}^2$ con un error de $1,08\%$.
 
-Los dos valores experimentales son cercanos al valor teórico de $9,78\ \text{m/s}^2$. Sin embargo, ambos quedaron por encima del valor esperado.
+El método con menor error fue el segundo, porque su resultado quedó más cerca de $9,78\ \text{m/s}^2$.
 
-El método que presentó menor error relativo fue el **método 2**, donde se obtuvo $g = 9,89\ \text{m/s}^2$ con un error porcentual de **1,08 %**. Este método dio un valor más cercano al valor teórico de San Pedro Sula.
+### ¿Qué fuentes de error pueden haber influido en las mediciones del periodo y la longitud del péndulo? ¿Cómo podrían minimizarse estos errores en futuras prácticas?
 
-El primer método presentó un error de **3,06 %**. Aunque este método usa varias longitudes y se basa directamente en la ecuación teórica $T^2 = (4\pi^2/g)L$, el valor experimental quedó ligeramente más alejado del valor real. Esto pudo deberse principalmente a errores en el cronometraje manual, al redondeo de los periodos y a la medición de la longitud efectiva del péndulo.
+Pudieron influir el tiempo de reacción al usar el cronómetro, errores al medir la longitud del péndulo, soltar la esfera con impulso y pequeñas desviaciones del movimiento recto.
 
-### Fuentes de error
-
-Las principales fuentes de error que pudieron influir en las mediciones fueron:
-
-- Tiempo de reacción al iniciar y detener el cronómetro.
-- Dificultad para soltar la esfera sin empujarla.
-- Movimiento del péndulo en forma de elipse en lugar de una línea recta.
-- Error al medir la longitud del hilo desde el punto de suspensión hasta el centro de la esfera.
-- Error al medir la distancia horizontal $X$ para calcular el ángulo.
-- Rozamiento con el aire y fricción en el punto de suspensión.
-- Posible estiramiento del hilo durante la práctica.
-
-### Cómo minimizar los errores
-
-Para reducir estos errores en futuras prácticas se recomienda:
-
-- Repetir cada medición varias veces y trabajar con promedios.
-- Usar sensores o fotopuertas en lugar de un cronómetro manual.
-- Medir cuidadosamente la longitud desde el punto de suspensión hasta el centro de masa de la esfera.
-- Asegurar que el péndulo oscile en un solo plano.
-- Evitar impulsos iniciales al soltar la esfera.
-- Usar amplitudes pequeñas cuando se quiera aplicar el modelo de pequeñas oscilaciones.
-
-En general, los resultados experimentales fueron aceptables para una práctica de laboratorio, ya que los errores porcentuales fueron menores al 5 %. Esto indica que el modelo del péndulo simple describe adecuadamente el comportamiento observado, aunque las mediciones estuvieron afectadas por errores experimentales propios del montaje y del cronometraje manual.
+Para reducirlos, conviene repetir mediciones, usar promedios, medir desde el punto de suspensión hasta el centro de la esfera y soltar el péndulo sin empujarlo.
 
 ---
 
 ## Conclusiones
 
-1. Se comprobó que el periodo del péndulo aumenta al incrementar la longitud del hilo. Al linealizar la relación mediante una gráfica de $T^2$ en función de $L$, se obtuvo una relación compatible con el modelo teórico $T^2 = (4\pi^2/g)L$, confirmando que el comportamiento experimental sigue la tendencia esperada para un péndulo simple.
+1. Se comprobó que la longitud del hilo influye directamente en el periodo del péndulo: mientras mayor fue la longitud, mayor fue el tiempo que tardó en completar una oscilación. Esto concuerda con el modelo teórico del péndulo simple.
 
-2. A partir del método de pequeñas oscilaciones se obtuvo una aceleración de la gravedad de $(10,08 \pm 0,07)\ \text{m/s}^2$, mientras que con el método de mayor amplitud se obtuvo $(9,89 \pm 0,08)\ \text{m/s}^2$. Ambos valores son cercanos al valor teórico de San Pedro Sula, $9,78\ \text{m/s}^2$, con errores porcentuales de 3,06 % y 1,08 %, respectivamente.
+2. Los dos métodos permitieron obtener valores cercanos a la gravedad teórica de San Pedro Sula. El primer método dio $10,08\ \text{m/s}^2$ y el segundo $9,89\ \text{m/s}^2$, por lo que ambos resultados fueron aceptables para una medición experimental.
 
-3. El método basado en el intercepto $T_0$ presentó el menor error relativo, por lo que resultó más cercano al valor teórico en esta práctica. Las diferencias con el valor esperado pueden atribuirse principalmente al cronometraje manual, errores en la medición de la longitud y la amplitud, fricción en el soporte y posibles desviaciones del movimiento ideal del péndulo.
+3. El método basado en el intercepto $T_0$ fue el más cercano al valor teórico, con un error relativo de $1,08\%$. Las diferencias restantes pueden explicarse por errores de cronometraje, medición de la longitud y pequeñas desviaciones del movimiento ideal del péndulo.
