@@ -186,26 +186,47 @@ Ahora se medirá cómo varía el periodo a mayor amplitud. Para esto, se mantend
 
 **Tabla 2. Periodo en función de la longitud del péndulo**
 
+Número de oscilaciones: **20**
+
 | N.° | $L$ (m) | $t$ (s) | $T$ (s) |
 |----:|--------|--------:|--------:|
-| 1 | 0,20 | 12,67 | 0,84 |
-| 2 | 0,40 | 18,25 | 1,22 |
-| 3 | 0,60 | 23,09 | 1,54 |
-| 4 | 0,80 | 26,60 | 1,77 |
-| 5 | 1,00 | 29,23 | 1,95 |
+| 1 | 0,20 | 18,11 | 0,9055 |
+| 2 | 0,40 | 24,64 | 1,2320 |
+| 3 | 0,60 | 30,43 | 1,5215 |
+| 4 | 0,80 | 35,32 | 1,7660 |
+| 5 | 1,00 | 39,81 | 1,9905 |
+
+El periodo se calculó mediante:
+
+$$
+T = \frac{t}{20}
+$$
 
 **Tabla 3. Periodo en función de la variación angular**
 
+Número de oscilaciones: **10**  
+Longitud fija: $L = 1,00\ \text{m}$
+
 | N.° | $X$ (m) | $t$ (s) | $T$ (s) | $\theta$ (°) | $\sin^2(\theta/2)$ |
 |----:|--------|--------:|--------:|-------------:|--------------------:|
-| 1 | 0,05 | 15,23 | 1,523 | 4,78° | 0,001739 |
-| 2 | 0,10 | 15,30 | 1,530 | 9,59° | 0,006987 |
-| 3 | 0,15 | 15,38 | 1,538 | 14,48° | 0,015883 |
-| 4 | 0,20 | 15,40 | 1,540 | 19,47° | 0,028592 |
-| 5 | 0,25 | 15,46 | 1,546 | 24,62° | 0,045455 |
-| 6 | 0,30 | 15,52 | 1,552 | 30,00° | 0,066987 |
+| 1 | 0,05 | 19,80 | 1,980 | 2,87° | 0,000625 |
+| 2 | 0,10 | 20,11 | 2,011 | 5,74° | 0,002506 |
+| 3 | 0,15 | 20,21 | 2,021 | 8,63° | 0,005661 |
+| 4 | 0,20 | 20,16 | 2,016 | 11,54° | 0,010102 |
+| 5 | 0,25 | 20,30 | 2,030 | 14,48° | 0,015382 |
+| 6 | 0,30 | 20,31 | 2,031 | 17,46° | 0,023036 |
 
-$L = 0,60\ \text{m}$
+El periodo y el ángulo se calcularon mediante:
+
+$$
+T = \frac{t}{10}
+$$
+
+$$
+\theta = \sin^{-1}\left(\frac{X}{L}\right)
+$$
+
+Los valores de $\sin^2(\theta/2)$ se transcribieron tal como aparecen en la pizarra.
 
 ---
 
@@ -215,13 +236,15 @@ $L = 0,60\ \text{m}$
 
 Con los datos de la **Tabla 2**, se grafica el periodo $T$ en función de la longitud $L$ del péndulo.
 
+**Tabla para la gráfica 1: $T$ en función de $L$**
+
 | $L$ (m) | $T$ (s) |
 |--------:|--------:|
-| 0,20 | 0,84 |
-| 0,40 | 1,22 |
-| 0,60 | 1,54 |
-| 0,80 | 1,77 |
-| 1,00 | 1,95 |
+| 0,20 | 0,9055 |
+| 0,40 | 1,2320 |
+| 0,60 | 1,5215 |
+| 0,80 | 1,7660 |
+| 1,00 | 1,9905 |
 
 Al graficar estos puntos se observa que el periodo aumenta cuando aumenta la longitud del péndulo. Esta relación no es completamente lineal, ya que teóricamente:
 
@@ -245,28 +268,30 @@ $$
 
 De esta forma, se grafica $T^2$ en función de $L$.
 
+**Tabla para la gráfica 2: $T^2$ en función de $L$**
+
 | $L$ (m) | $T$ (s) | $T^2$ (s²) |
-|--------:|--------:|-----------:|
-| 0,20 | 0,845 | 0,7135 |
-| 0,40 | 1,217 | 1,4803 |
-| 0,60 | 1,539 | 2,3695 |
-| 0,80 | 1,773 | 3,1447 |
-| 1,00 | 1,949 | 3,7973 |
+| ------: | ------: | ---------: |
+|    0,20 |  0,9055 |     0,8199 |
+|    0,40 |  1,2320 |     1,5178 |
+|    0,60 |  1,5215 |     2,3150 |
+|    0,80 |  1,7660 |     3,1188 |
+|    1,00 |  1,9905 |     3,9621 |
 
 Los valores de $T$ se obtuvieron dividiendo el tiempo medido entre el número de oscilaciones usadas en la tabla:
 
 $$
-T = \frac{t}{15}
+T = \frac{t}{20}
 $$
 
-Por ejemplo, para la cuarta medición corregida:
+Por ejemplo, para la cuarta medición:
 
 $$
-T = \frac{26,60}{15} = 1,773\ \text{s}
+T = \frac{35,32}{20} = 1,766\ \text{s}
 $$
 
 $$
-T^2 = (1,773)^2 = 3,1447\ \text{s}^2
+T^2 = (1,766)^2 = 3,1188\ \text{s}^2
 $$
 
 ### 3. Ajuste lineal para $T^2$ en función de $L$
@@ -309,27 +334,27 @@ Se construye la siguiente tabla auxiliar:
 
 | $L$ (m) | $T^2$ (s²) | $LT^2$ | $L^2$ |
 |--------:|-----------:|-------:|------:|
-| 0,20 | 0,7135 | 0,1427 | 0,0400 |
-| 0,40 | 1,4803 | 0,5921 | 0,1600 |
-| 0,60 | 2,3695 | 1,4217 | 0,3600 |
-| 0,80 | 3,1447 | 2,5158 | 0,6400 |
-| 1,00 | 3,7973 | 3,7973 | 1,0000 |
-| **Total** | | **8,4696** | **2,2000** |
+| 0,20 | 0,8199 | 0,1640 | 0,0400 |
+| 0,40 | 1,5178 | 0,6071 | 0,1600 |
+| 0,60 | 2,3150 | 1,3890 | 0,3600 |
+| 0,80 | 3,1188 | 2,4950 | 0,6400 |
+| 1,00 | 3,9621 | 3,9621 | 1,0000 |
+| **Total** | | **8,6172** | **2,2000** |
 
 Sustituyendo en la fórmula:
 
 $$
-B = \frac{8,4696}{2,2000}
+B = \frac{8,6172}{2,2000}
 $$
 
 $$
-B = 3,850\ \text{s}^2/\text{m}
+B = 3,917\ \text{s}^2/\text{m}
 $$
 
 Así, la ecuación de mejor ajuste queda:
 
 $$
-T^2 = 3,850L
+T^2 = 3,917L
 $$
 
 Para la incertidumbre de la pendiente se usa:
@@ -347,17 +372,17 @@ $$
 El ajuste da:
 
 $$
-\sigma_y = 0,0657
+\sigma_y = 0,0425
 $$
 
 $$
-\sigma_B = \frac{0,0657}{\sqrt{2,2000}} = 0,044\ \text{s}^2/\text{m}
+\sigma_B = \frac{0,0425}{\sqrt{2,2000}} = 0,029\ \text{s}^2/\text{m}
 $$
 
 Por lo tanto:
 
 $$
-B = (3,850 \pm 0,044)\ \text{s}^2/\text{m}
+B = (3,917 \pm 0,029)\ \text{s}^2/\text{m}
 $$
 
 ### 4. Valor de la aceleración de la gravedad usando la pendiente
@@ -383,31 +408,33 @@ $$
 Sustituyendo la pendiente experimental:
 
 $$
-g = \frac{4\pi^2}{3,850}
+g = \frac{4\pi^2}{3,917}
 $$
 
 $$
-g = 10,25\ \text{m/s}^2
+g = 10,08\ \text{m/s}^2
 $$
 
 Considerando la incertidumbre obtenida del ajuste lineal:
 
    $$
-   g = (10,25 \pm 0,12)\ \text{m/s}^2
+   g = (10,08 \pm 0,07)\ \text{m/s}^2
    $$
 
 ### 5. Gráfico de $T$ en función de $\sin^2(\theta/2)$
 
 Con los datos de la **Tabla 3**, se grafica el periodo $T$ en función de $\sin^2(\theta/2)$.
 
+**Tabla para la gráfica 3: $T$ en función de $\sin^2(\theta/2)$**
+
 | $\sin^2(\theta/2)$ | $T$ (s) |
 |-------------------:|--------:|
-| 0,001739 | 1,523 |
-| 0,006987 | 1,530 |
-| 0,015883 | 1,538 |
-| 0,028592 | 1,540 |
-| 0,045455 | 1,546 |
-| 0,066987 | 1,552 |
+| 0,000625 | 1,980 |
+| 0,002506 | 2,011 |
+| 0,005661 | 2,021 |
+| 0,010102 | 2,016 |
+| 0,015382 | 2,030 |
+| 0,023036 | 2,031 |
 
 Se observa que el periodo aumenta ligeramente conforme aumenta la amplitud angular. Esto concuerda con la teoría, ya que para amplitudes mayores el periodo deja de ser exactamente igual al periodo de pequeñas oscilaciones.
 
@@ -439,24 +466,138 @@ $$
 b = T_0
 $$
 
+Para mostrar de dónde sale el intercepto, se usa el ajuste lineal por mínimos cuadrados:
+
+$$
+m = \frac{n\sum xy - \sum x\sum y}{n\sum x^2 - (\sum x)^2}
+$$
+
+$$
+b = \frac{\sum y - m\sum x}{n}
+$$
+
+donde:
+
+$$
+x = \sin^2\left(\frac{\theta}{2}\right)
+$$
+
+$$
+y = T
+$$
+
+La tabla auxiliar para el ajuste es:
+
+| $x = \sin^2(\theta/2)$ | $y = T$ (s) | $xy$ | $x^2$ |
+|------------------------:|------------:|-----:|------:|
+| 0,000625 | 1,980 | 0,001238 | 0,00000039 |
+| 0,002506 | 2,011 | 0,005040 | 0,00000628 |
+| 0,005661 | 2,021 | 0,011441 | 0,00003205 |
+| 0,010102 | 2,016 | 0,020366 | 0,00010205 |
+| 0,015382 | 2,030 | 0,031225 | 0,00023661 |
+| 0,023036 | 2,031 | 0,046786 | 0,00053066 |
+| **Total** | **12,089** | **0,116095** | **0,00090803** |
+
+Además:
+
+$$
+\sum x = 0,057312
+$$
+
+$$
+n = 6
+$$
+
+Sustituyendo:
+
+$$
+m = \frac{6(0,116095) - (0,057312)(12,089)}{6(0,00090803) - (0,057312)^2}
+$$
+
+$$
+m = 1,722
+$$
+
+Luego:
+
+$$
+b = \frac{12,089 - (1,722)(0,057312)}{6}
+$$
+
+$$
+b = 1,998\ \text{s}
+$$
+
+Como $b = T_0$, entonces:
+
+$$
+T_0 = 1,998\ \text{s}
+$$
+
 El ajuste lineal de los datos experimentales da:
 
 $$
-T = 0,403\sin^2\left(\frac{\theta}{2}\right) + 1,527
+T = 1,722\sin^2\left(\frac{\theta}{2}\right) + 1,998
 $$
 
 con:
 
 $$
-m = 0,403\ \text{s}
+m = 1,722\ \text{s}
 $$
 
 $$
-b = 1,527\ \text{s}
+b = 1,998\ \text{s}
 $$
 
 $$
-R^2 = 0,910
+R^2 = 0,608
+$$
+
+Ahora se compara este resultado con la ecuación teórica:
+
+$$
+T = T_0 + \frac{T_0}{4}\sin^2\left(\frac{\theta}{2}\right)
+$$
+
+De esta comparación se identifica que:
+
+$$
+b = T_0
+$$
+
+y que la pendiente teórica debe ser:
+
+$$
+m = \frac{T_0}{4}
+$$
+
+Como el intercepto experimental fue:
+
+$$
+T_0 = 1,998\ \text{s}
+$$
+
+entonces la pendiente teórica esperada sería:
+
+$$
+m_{\text{teórica}} = \frac{1,998}{4}
+$$
+
+$$
+m_{\text{teórica}} = 0,4995\ \text{s}
+$$
+
+Sin embargo, la pendiente experimental obtenida del ajuste fue:
+
+$$
+m_{\text{experimental}} = 1,722\ \text{s}
+$$
+
+La diferencia entre la pendiente experimental y la pendiente teórica indica que los datos de amplitud presentan dispersión experimental. Esto también se observa en el valor de $R^2 = 0,608$, que muestra que el ajuste lineal no representa los datos con tanta precisión como en el primer método. Aun así, el intercepto permite estimar el periodo para amplitudes pequeñas, por lo que se toma:
+
+$$
+T_0 = 1,998\ \text{s}
 $$
 
 ### 7. Valor del periodo $T_0$ a partir del intercepto
@@ -467,10 +608,64 @@ $$
 T_0 = b
 $$
 
+La incertidumbre de $T_0$ corresponde a la incertidumbre del intercepto $b$ del ajuste lineal. Para calcularla se usa:
+
+$$
+\sigma_b = s\sqrt{\frac{1}{n} + \frac{\bar{x}^2}{\sum (x_i - \bar{x})^2}}
+$$
+
+donde:
+
+$$
+s = \sqrt{\frac{\sum (y_i - Y_i)^2}{n - 2}}
+$$
+
+Para este ajuste:
+
+$$
+\sum (y_i - Y_i)^2 = 0,000689
+$$
+
+$$
+n = 6
+$$
+
+Por lo tanto:
+
+$$
+s = \sqrt{\frac{0,000689}{6 - 2}} = 0,0131
+$$
+
+Además:
+
+$$
+\bar{x} = 0,009552
+$$
+
+$$
+\sum (x_i - \bar{x})^2 = 0,0003606
+$$
+
+Sustituyendo:
+
+$$
+\sigma_b = 0,0131\sqrt{\frac{1}{6} + \frac{(0,009552)^2}{0,0003606}}
+$$
+
+$$
+\sigma_b = 0,0085\ \text{s}
+$$
+
+Redondeando:
+
+$$
+\sigma_b \approx 0,009\ \text{s}
+$$
+
 Por lo tanto:
 
    $$
-   T_0 = (1,527 \pm 0,002)\ \text{s}
+   T_0 = (1,998 \pm 0,009)\ \text{s}
    $$
 
 ### 8. Valor de la aceleración de la gravedad usando $T_0$
@@ -490,27 +685,69 @@ $$
 Usando:
 
 $$
-L = 0,60\ \text{m}
+L = 1,00\ \text{m}
 $$
 
 $$
-T_0 = 1,527\ \text{s}
+T_0 = 1,998\ \text{s}
 $$
 
 se obtiene:
 
 $$
-g = \frac{4\pi^2(0,60)}{(1,527)^2}
+g = \frac{4\pi^2(1,00)}{(1,998)^2}
 $$
 
 $$
-g = 10,16\ \text{m/s}^2
+g = 9,89\ \text{m/s}^2
 $$
 
 Considerando la incertidumbre del intercepto:
 
+Como $g$ depende de $T_0$, la incertidumbre se propaga a partir de:
+
+$$
+g = \frac{4\pi^2L}{T_0^2}
+$$
+
+Si se considera que la incertidumbre principal proviene de $T_0$, entonces:
+
+$$
+\delta g = g\left(2\frac{\delta T_0}{T_0}\right)
+$$
+
+Usando:
+
+$$
+g = 9,89\ \text{m/s}^2
+$$
+
+$$
+T_0 = 1,998\ \text{s}
+$$
+
+$$
+\delta T_0 = 0,0085\ \text{s}
+$$
+
+se obtiene:
+
+$$
+\delta g = 9,89\left(2\frac{0,0085}{1,998}\right)
+$$
+
+$$
+\delta g = 0,084\ \text{m/s}^2
+$$
+
+Redondeando:
+
+$$
+\delta g \approx 0,08\ \text{m/s}^2
+$$
+
    $$
-   g = (10,16 \pm 0,03)\ \text{m/s}^2
+   g = (9,89 \pm 0,08)\ \text{m/s}^2
    $$
 
 ---
@@ -536,71 +773,30 @@ donde:
 
 | Método | Valor experimental de $g$ (m/s²) | Error relativo | Error porcentual |
 |-------|----------------------------------:|---------------:|-----------------:|
-| Método 1: pendiente de $T^2$ vs. $L$ | 10,25 | 0,0481 | 4,81 % |
-| Método 2: intercepto $T_0$ | 10,16 | 0,0386 | 3,86 % |
+| Método 1: pendiente de $T^2$ vs. $L$ | 10,08 | 0,0306 | 3,06 % |
+| Método 2: intercepto $T_0$ | 9,89 | 0,0108 | 1,08 % |
 
 ### Error del primer método
 
 Para el primer método se obtuvo:
-
 $$
 V_r = 9,78\ \text{m/s}^2
 $$
 
 $$
-V_m = 10,25\ \text{m/s}^2
+V_m = 10,08\ \text{m/s}^2
 $$
-
-Primero se calcula el error absoluto:
-
-$$
-E_A = |V_r - V_m|
-$$
-
-Sustituyendo valores:
+Error relativo:
 
 $$
-E_A = |9,78 - 10,25|
-$$
-
-$$
-E_A = |-0,47|
-$$
-
-$$
-E_A = 0,47\ \text{m/s}^2
-$$
-
-Luego se calcula el error relativo:
-
-$$
-E_R = \frac{E_A}{|V_r|}
-$$
-
-Sustituyendo:
-
-$$
-E_R = \frac{0,47}{9,78}
-$$
-
-$$
-E_R = 0,0481
+E_R = \frac{|9,78 - 10,08|}{|9,78|}=0,0306
 $$
 
 Finalmente, el error porcentual es:
 
 $$
-E\% = E_R \times 100
+E\% = 0,0306 \times 100=3,06\%
 $$
-
-$$
-E\% = 0,0481 \times 100
-$$
-
-$$
-E\% = 4,81\%
-$$
-
 ### Error del segundo método
 
 Para el segundo método se obtuvo:
@@ -610,7 +806,7 @@ V_r = 9,78\ \text{m/s}^2
 $$
 
 $$
-V_m = 10,158\ \text{m/s}^2
+V_m = 9,89\ \text{m/s}^2
 $$
 
 Primero se calcula el error absoluto:
@@ -622,15 +818,15 @@ $$
 Sustituyendo valores:
 
 $$
-E_A = |9,78 - 10,158|
+E_A = |9,78 - 9,89|
 $$
 
 $$
-E_A = |-0,378|
+E_A = |-0,11|
 $$
 
 $$
-E_A = 0,378\ \text{m/s}^2
+E_A = 0,11\ \text{m/s}^2
 $$
 
 Luego se calcula el error relativo:
@@ -642,11 +838,11 @@ $$
 Sustituyendo:
 
 $$
-E_R = \frac{0,378}{9,78}
+E_R = \frac{0,11}{9,78}
 $$
 
 $$
-E_R = 0,0386
+E_R = 0,0108
 $$
 
 Finalmente, el error porcentual es:
@@ -656,18 +852,18 @@ E\% = E_R \times 100
 $$
 
 $$
-E\% = 0,0386 \times 100
+E\% = 0,0108 \times 100
 $$
 
 $$
-E\% = 3,86\%
+E\% = 1,08\%
 $$
 
 Los dos valores experimentales son cercanos al valor teórico de $9,78\ \text{m/s}^2$. Sin embargo, ambos quedaron por encima del valor esperado.
 
-El método que presentó menor error relativo fue el **método 2**, donde se obtuvo $g = 10,16\ \text{m/s}^2$ con un error porcentual de **3,86 %**. Este método dio un valor ligeramente más cercano al valor teórico de San Pedro Sula.
+El método que presentó menor error relativo fue el **método 2**, donde se obtuvo $g = 9,89\ \text{m/s}^2$ con un error porcentual de **1,08 %**. Este método dio un valor más cercano al valor teórico de San Pedro Sula.
 
-El primer método presentó un error de **4,81 %**. Aunque este método usa varias longitudes y se basa directamente en la ecuación teórica $T^2 = (4\pi^2/g)L$, el valor experimental quedó más alejado del valor real. Esto pudo deberse principalmente a errores en el cronometraje manual, al redondeo de los periodos y a la medición de la longitud efectiva del péndulo.
+El primer método presentó un error de **3,06 %**. Aunque este método usa varias longitudes y se basa directamente en la ecuación teórica $T^2 = (4\pi^2/g)L$, el valor experimental quedó ligeramente más alejado del valor real. Esto pudo deberse principalmente a errores en el cronometraje manual, al redondeo de los periodos y a la medición de la longitud efectiva del péndulo.
 
 ### Fuentes de error
 
@@ -700,6 +896,6 @@ En general, los resultados experimentales fueron aceptables para una práctica d
 
 1. Se comprobó que el periodo del péndulo aumenta al incrementar la longitud del hilo. Al linealizar la relación mediante una gráfica de $T^2$ en función de $L$, se obtuvo una relación compatible con el modelo teórico $T^2 = (4\pi^2/g)L$, confirmando que el comportamiento experimental sigue la tendencia esperada para un péndulo simple.
 
-2. A partir del método de pequeñas oscilaciones se obtuvo una aceleración de la gravedad de $(10,25 \pm 0,12)\ \text{m/s}^2$, mientras que con el método de mayor amplitud se obtuvo $(10,16 \pm 0,03)\ \text{m/s}^2$. Ambos valores son cercanos al valor teórico de San Pedro Sula, $9,78\ \text{m/s}^2$, con errores porcentuales de 4,81 % y 3,86 %, respectivamente.
+2. A partir del método de pequeñas oscilaciones se obtuvo una aceleración de la gravedad de $(10,08 \pm 0,07)\ \text{m/s}^2$, mientras que con el método de mayor amplitud se obtuvo $(9,89 \pm 0,08)\ \text{m/s}^2$. Ambos valores son cercanos al valor teórico de San Pedro Sula, $9,78\ \text{m/s}^2$, con errores porcentuales de 3,06 % y 1,08 %, respectivamente.
 
-3. El método basado en el intercepto $T_0$ presentó el menor error relativo, por lo que resultó ligeramente más cercano al valor teórico en esta práctica. Las diferencias con el valor esperado pueden atribuirse principalmente al cronometraje manual, errores en la medición de la longitud y la amplitud, fricción en el soporte y posibles desviaciones del movimiento ideal del péndulo.
+3. El método basado en el intercepto $T_0$ presentó el menor error relativo, por lo que resultó más cercano al valor teórico en esta práctica. Las diferencias con el valor esperado pueden atribuirse principalmente al cronometraje manual, errores en la medición de la longitud y la amplitud, fricción en el soporte y posibles desviaciones del movimiento ideal del péndulo.
