@@ -824,7 +824,7 @@ $$
 
 Los dos valores fueron cercanos al valor teórico. El primer método dio $10,08\ \text{m/s}^2$ con un error de $3,06\%$, mientras que el segundo dio $9,89\ \text{m/s}^2$ con un error de $1,08\%$.
 
-El método con menor error fue el segundo, porque su resultado quedó más cerca de $9,78\ \text{m/s}^2$.
+El método con menor error fue el segundo. Esto pudo ocurrir porque se mantuvo fija la longitud del péndulo, reduciendo errores asociados a cambiar y medir distintas longitudes. En cambio, en el primer método cualquier pequeño error al medir $L$ afecta directamente la pendiente del gráfico y, por lo tanto, el valor calculado de $g$.
 
 ### ¿Qué fuentes de error pueden haber influido en las mediciones del periodo y la longitud del péndulo? ¿Cómo podrían minimizarse estos errores en futuras prácticas?
 
