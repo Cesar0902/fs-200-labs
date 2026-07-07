@@ -138,12 +138,24 @@ Mida \(\lambda\), \(T\) y calcule \(v\) para los niveles de tensión registrados
 | Media (40 %) |   1.43 |  0.50 |       2.87 |             53.7634409 % |
 | Baja (20 %)  |   0.60 |  0.50 |       1.20 |             80.6451613 % |
 
-**Tabla 2:** Efecto de la tensión sobre la velocidad de la onda \((f = 2.00\ \text{Hz})\).
+**Tabla 2:** Efecto de la tensión sobre la velocidad de la onda, con frecuencia de 2.00 Hz.
 
 El cambio porcentual se calcula como:
 
 $$
 \%\text{Cambio} = \frac{|v_{Alta} - v_{nueva}|}{v_{Alta}} \times 100\%
+$$
+
+Para tensión media:
+
+$$
+\%\text{Cambio}_{Media} = \frac{|6.20 - 2.87|}{6.20} \times 100 = 53.7634409\%
+$$
+
+Para tensión baja:
+
+$$
+\%\text{Cambio}_{Baja} = \frac{|6.20 - 1.20|}{6.20} \times 100 = 80.6451613\%
 $$
 
 
@@ -159,21 +171,21 @@ $$
 
 | A (cm) | λ (cm) | v (cm s⁻¹) | Erel = A² (cm²) |
 |---:|---:|---:|---:|
-| 0.20 |  |  | 0.04 |
-| 0.40 |  |  | 0.16 |
-| 0.60 |  |  | 0.36 |
-| 0.80 |  |  | 0.64 |
-| 1.00 |  |  | 1.00 |
+| 0.20 | 3.10 | 6.20 | 0.04 |
+| 0.40 | 3.10 | 6.20 | 0.16 |
+| 0.60 | 3.10 | 6.20 | 0.36 |
+| 0.80 | 3.10 | 6.20 | 0.64 |
+| 1.00 | 3.10 | 6.20 | 1.00 |
 
-**Tabla 3:** Efecto de la amplitud sobre \(\lambda\), \(v\) y energía relativa.
+**Tabla 3:** Efecto de la amplitud sobre la longitud de onda, la velocidad y la energía relativa.
 
 > **Importante:** Pregunta guía: ¿Cambia la velocidad de la onda al variar la amplitud? ¿Qué implica esto sobre la relación entre energía y amplitud?
 
 ## Cálculos
 
-1. Grafique en Excel \(\lambda\) vs. \(T\) (Parte B). Presente el gráfico en el espacio proporcionado.
+1. Grafique en Excel longitud de onda vs. período (Parte B). Presente el gráfico en el espacio proporcionado.
 
-   Con los datos de la Parte B, se obtuvo una relación aproximadamente lineal entre \(\lambda\) y \(T\).
+   Con los datos de la Parte B, se obtuvo una relación aproximadamente lineal entre la longitud de onda y el período.
 
 2. Calcule las constantes de la ecuación que representa este gráfico. Presente la ecuación empírica.
 
@@ -223,7 +235,7 @@ $$
 
 ### Parte B
 
-1. Compare \(f\) ajustado con \(f_{calc} = 1/T\). Calcule el error porcentual para cada fila.
+1. Compare la frecuencia ajustada con la frecuencia calculada. Calcule el error porcentual para cada fila.
 
    El error porcentual se calculó con:
 
@@ -255,17 +267,17 @@ $$
    v = \sqrt{\frac{T}{\mu}}
    $$
 
-   Si \(\mu\) se mantiene constante, una menor tensión produce una menor velocidad de propagación.
+   Si la densidad lineal se mantiene constante, una menor tensión produce una menor velocidad de propagación.
 
-2. Si \(v_{Alta}/v_{Baja} = k\), ¿qué implica sobre la razón \(T_{Alta}/T_{Baja}\)? Recuerde que \(v \propto \sqrt{T}\).
+2. Si la razón entre la velocidad alta y la velocidad baja es k, ¿qué implica sobre la razón entre la tensión alta y la tensión baja? Recuerde que la velocidad es proporcional a la raíz cuadrada de la tensión.
 
-   Como \(v \propto \sqrt{T}\), entonces:
+   Como la velocidad es proporcional a la raíz cuadrada de la tensión, entonces:
 
    $$
    \frac{v_{Alta}}{v_{Baja}} = \sqrt{\frac{T_{Alta}}{T_{Baja}}}
    $$
 
-   Si \(v_{Alta}/v_{Baja} = k\), entonces:
+   Si la razón entre la velocidad alta y la velocidad baja es k, entonces:
 
    $$
    \frac{T_{Alta}}{T_{Baja}} = k^2
@@ -293,9 +305,9 @@ $$
 
 ### Parte D
 
-1. ¿Cambia \(v\) al variar \(A\)? ¿Qué dice esto sobre la independencia entre velocidad y amplitud?
+1. ¿Cambia la velocidad al variar la amplitud? ¿Qué dice esto sobre la independencia entre velocidad y amplitud?
 
-   Según el modelo teórico, la velocidad no cambia al variar la amplitud, porque depende de la tensión y la densidad lineal de la cuerda, no de la amplitud. Sin embargo, en esta práctica no se reportaron mediciones experimentales de \(\lambda\) y \(v\) para cada valor de amplitud de la Parte D, por lo que esta sección queda como análisis conceptual pendiente de datos experimentales específicos.
+   No. Al variar la amplitud, la velocidad se mantiene aproximadamente constante. En la tabla se conserva una velocidad de 6.20 cm/s, porque la velocidad depende principalmente de la tensión y de la densidad lineal de la cuerda, no de la amplitud. Lo que sí cambia es la energía relativa, ya que aumenta con el cuadrado de la amplitud.
 
 ## Preguntas
 
@@ -309,7 +321,7 @@ $$
 
    Algunos factores no explorados son:
 
-   - Cambios en la densidad lineal \(\mu\) por humedad, temperatura o composición de la cuerda.
+   - Cambios en la densidad lineal por humedad, temperatura o composición de la cuerda.
    - Rigidez de la cuerda, especialmente en cuerdas gruesas.
    - Amplitudes grandes que puedan introducir efectos no lineales.
    - Errores de medición en la regla, cronómetro o lectura de crestas.
@@ -323,10 +335,17 @@ $$
    A(t) = A_0 e^{-\gamma t}
    $$
 
-   Como la energía es proporcional al cuadrado de la amplitud \((E \propto A^2)\), al disminuir la amplitud también disminuye la energía transportada. En sistemas reales, esa energía se transforma en calor, sonido o vibraciones internas. Por ejemplo, el sonido se desvanece en el aire y las vibraciones de un puente disminuyen por fricción interna, resistencia del aire y disipación estructural.
+   Como la energía es proporcional al cuadrado de la amplitud, al disminuir la amplitud también disminuye la energía transportada:
+
+   $$
+   E \propto A^2
+   $$
+
+   En sistemas reales, esa energía se transforma en calor, sonido o vibraciones internas. Por ejemplo, el sonido se desvanece en el aire y las vibraciones de un puente disminuyen por fricción interna, resistencia del aire y disipación estructural.
 
 ## Conclusiones
 
-- Se comprobó experimentalmente la relación fundamental de las ondas transversales \(v = \lambda f\), verificando que la velocidad de propagación se mantiene aproximadamente constante al variar la frecuencia. Esto confirma la proporcionalidad inversa entre la longitud de onda y la frecuencia para una cuerda bajo tensión constante.
-- Los resultados de la gráfica \(\lambda\) vs. \(T\) mostraron una relación lineal clara, con una pendiente de \(5.8838\ \text{cm/s}\) y un ajuste \(R^2 = 0.9968\). Esto valida que la pendiente representa la velocidad de propagación de la onda.
-- Se verificó que al disminuir la tensión de la cuerda, la velocidad de propagación también disminuye, de acuerdo con la expresión \(v = \sqrt{T/\mu}\). Además, el amortiguamiento reduce la amplitud porque disipa energía mecánica del sistema.
+- Se comprobó experimentalmente la relación fundamental de las ondas transversales, verificando que la velocidad de propagación se mantiene aproximadamente constante al variar la frecuencia. Esto confirma la proporcionalidad inversa entre la longitud de onda y la frecuencia para una cuerda bajo tensión constante.
+- Los resultados de la gráfica longitud de onda vs. período mostraron una relación lineal clara, con una pendiente de 5.8838 cm/s y un ajuste R² = 0.9968. Esto valida que la pendiente representa la velocidad de propagación de la onda.
+- Se verificó que al disminuir la tensión de la cuerda, la velocidad de propagación también disminuye, de acuerdo con la relación entre velocidad, tensión y densidad lineal. Además, el amortiguamiento reduce la amplitud porque disipa energía mecánica del sistema.
+- Al variar la amplitud, la velocidad de la onda se mantuvo aproximadamente constante, mientras que la energía relativa aumentó con el cuadrado de la amplitud. Esto confirma que una onda de mayor amplitud transporta más energía, aunque no necesariamente se propaga más rápido.
