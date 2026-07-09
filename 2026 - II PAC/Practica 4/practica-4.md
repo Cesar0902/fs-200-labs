@@ -39,11 +39,11 @@ A la energía asociada a la temperatura se le llama energía interna, y se defin
 
 El calor está dado por la siguiente ecuación:
 
-```text
-Q = mc∆T                                                    (1)
-```
+$$
+Q = mc\Delta T \tag{1}
+$$
 
-Siendo Q el calor en Joules, m la masa en kilogramos y ∆T la diferencia de temperatura en escala Celsius o absoluta.
+Siendo \(Q\) el calor en Joules, \(m\) la masa en kilogramos y \(\Delta T\) la diferencia de temperatura en escala Celsius o absoluta.
 
 Podemos definir diferentes tipos de sistemas los cuales describen la conservación de la energía:
 
@@ -53,29 +53,35 @@ Podemos definir diferentes tipos de sistemas los cuales describen la conservaci�
 
 Definimos la primera ley de la termodinámica como “la energía interna de un sistema cambia cuando se le transfiere calor o se realiza un trabajo sobre él”, definiendo la siguiente ecuación:
 
-```text
-∆U = Q + W                                                  (2)
-```
+$$
+\Delta U = Q + W \tag{2}
+$$
 
-Con ∆U cambio en la energía interna, Q el intercambio de calor con los alrededores y W el intercambio de trabajo con los alrededores. Tomando la primera ley de la termodinámica en un sistema aislado, tendremos que ∆U = 0, por lo que Q = 0 y W = 0. Definimos el calor neto como:
+Con \(\Delta U\) cambio en la energía interna, \(Q\) el intercambio de calor con los alrededores y \(W\) el intercambio de trabajo con los alrededores. Tomando la primera ley de la termodinámica en un sistema aislado, tendremos que \(\Delta U = 0\), por lo que \(Q = 0\) y \(W = 0\). Definimos el calor neto como:
 
-```text
-ΣQi = 0                                                     (3)
-```
+$$
+\sum Q_i = 0 \tag{3}
+$$
 
 Si se considera que se aplica la técnica de la calorimetría para determinar el valor de la capacidad calorífica específica de una sustancia desconocida, y el calorímetro corresponde a un sistema aislado que contiene agua, recipiente interno del calorímetro y muestra desconocida, se sabe que los calores involucrados al entrar estos tres en contacto térmico son:
 
-```text
-Qa   = ma ca (Tf − Tia)                                     (4)
-Qcal = mcal ccal (Tf − Tia)                                 (5)
-Qm   = mm cm (Tf − Tim)                                     (6)
-```
+$$
+Q_a = m_a c_a (T_f - T_{ia}) \tag{4}
+$$
 
-Con Qa el calor transferido del agua, Qcal el calor transferido del calorímetro y Qm el calor transferido de la muestra metálica, ma la masa del agua, mcal la masa del calorímetro y mm la masa de la muestra metálica, ca el calor específico del agua, ccal el calor específico del calorímetro y cm el calor específico de la muestra metálica, Tia es la temperatura inicial tanto del agua como del calorímetro, Tim la temperatura inicial de la muestra metálica y Tf la temperatura final del sistema. Sustituyendo (4), (5) y (6) en la ecuación (3) se obtiene:
+$$
+Q_{cal} = m_{cal} c_{cal} (T_f - T_{ia}) \tag{5}
+$$
 
-```text
-ma ca (Tf − Tia) + mcal ccal (Tf − Tia) + mm cm (Tf − Tim) = 0      (7)
-```
+$$
+Q_m = m_m c_m (T_f - T_{im}) \tag{6}
+$$
+
+Con \(Q_a\) el calor transferido del agua, \(Q_{cal}\) el calor transferido del calorímetro y \(Q_m\) el calor transferido de la muestra metálica, \(m_a\) la masa del agua, \(m_{cal}\) la masa del calorímetro y \(m_m\) la masa de la muestra metálica, \(c_a\) el calor específico del agua, \(c_{cal}\) el calor específico del calorímetro y \(c_m\) el calor específico de la muestra metálica, \(T_{ia}\) es la temperatura inicial tanto del agua como del calorímetro, \(T_{im}\) la temperatura inicial de la muestra metálica y \(T_f\) la temperatura final del sistema. Sustituyendo (4), (5) y (6) en la ecuación (3) se obtiene:
+
+$$
+m_a c_a (T_f - T_{ia}) + m_{cal} c_{cal} (T_f - T_{ia}) + m_m c_m (T_f - T_{im}) = 0 \tag{7}
+$$
 
 ---
 
@@ -104,53 +110,52 @@ ma ca (Tf − Tia) + mcal ccal (Tf − Tia) + mm cm (Tf − Tim) = 0      (7)
 
 ### Primera muestra metálica
 
-| mm (g) | mcal (g) |
-| ------ | -------- |
-|        |          |
+| \(m_m\) (g) | \(m_{cal}\) (g) | Material | \(c_e\) referencia (J/g◦C) |
+| ------------ | ---------------- | -------- | ---------------------------: |
+| 101.9        | 25.2             | Aluminio | 0.8953                       |
 
 **Tabla 1:** Mediciones de valores de masa para el calorímetro y la muestra metálica (Primera muestra metálica).
 
-| ma (g) | Tia (◦C) | Tim (◦C) | Tf (◦C) |
-| ------ | -------- | -------- | ------- |
-|        |          |          |         |
-|        |          |          |         |
-|        |          |          |         |
-|        |          |          |         |
+| Ensayo | \(m_a\) (g) | \(T_{ia}\) (◦C) | \(T_{im}\) (◦C) | \(T_f\) (◦C) |
+| ------ | ------------ | ------------------ | ------------------ | -------------- |
+| 1      | 149.4        | 23.5               | 95.3               | 32.0           |
+| 2      | 151.0        | 23.3               | 95.0               | 31.8           |
 
 **Tabla 2:** Mediciones de masa del agua y temperaturas inicial y final de equilibrio (Primera muestra metálica).
 
 ### Segunda muestra metálica
 
-| mm (g) | mcal (g) |
-| ------ | -------- |
-|        |          |
+| \(m_m\) (g) | \(m_{cal}\) (g) | Material | \(c_e\) referencia (J/g◦C) |
+| ------------ | ---------------- | -------- | ---------------------------: |
+| 100.0        | 25.2             | Latón    | 0.388                        |
 
 **Tabla 3:** Mediciones de valores de masa para el calorímetro y la muestra metálica (Segunda muestra metálica).
 
-| ma (g) | Tia (◦C) | Tim (◦C) | Tf (◦C) |
-| ------ | -------- | -------- | ------- |
-|        |          |          |         |
-|        |          |          |         |
-|        |          |          |         |
-|        |          |          |         |
+| Ensayo | \(m_a\) (g) | \(T_{ia}\) (◦C) | \(T_{im}\) (◦C) | \(T_f\) (◦C) |
+| ------ | ------------ | ------------------ | ------------------ | -------------- |
+| 1      | 153.5        | 23.0               | 95.3               | 26.5           |
+| 2      | 151.8        | 23.1               | 95.1               | 27.0           |
 
 **Tabla 4:** Mediciones de masa del agua y temperaturas inicial y final de equilibrio (Segunda muestra metálica).
 
 ### Variables y constantes
 
-1. mm : Masa de la muestra.
-2. Tf : Temperatura de equilibrio.
-3. ma : Masa del agua.
-4. mcal: Masa del calorímetro.
-5. Tia : Temperatura inicial del agua.
-6. ca : Calor específico del agua.
-7. ccal: Calor específico del calorímetro.
-8. Tim : Temperatura inicial de la muestra.
+1. \(m_m\) : Masa de la muestra.
+2. \(T_f\) : Temperatura de equilibrio.
+3. \(m_a\) : Masa del agua.
+4. \(m_{cal}\): Masa del calorímetro.
+5. \(T_{ia}\) : Temperatura inicial del agua.
+6. \(c_a\) : Calor específico del agua.
+7. \(c_{cal}\): Calor específico del calorímetro.
+8. \(T_{im}\) : Temperatura inicial de la muestra.
 
-```text
-ca   = 4.182 J/g◦C
-ccal = 0.896 J/g◦C
-```
+$$
+c_a = 4.182\ \text{J/g◦C}
+$$
+
+$$
+c_{cal} = 0.896\ \text{J/g◦C}
+$$
 
 ---
 
@@ -158,28 +163,117 @@ ccal = 0.896 J/g◦C
 
 1. Plantee la ecuación de calorimetría para el calor específico del cilindro metálico.
 
+Partiendo de la conservación de energía:
+
+$$
+Q_a + Q_{cal} + Q_m = 0
+$$
+
+$$
+m_a c_a (T_f - T_{ia}) + m_{cal} c_{cal} (T_f - T_{ia}) + m_m c_m (T_f - T_{im}) = 0
+$$
+
+Despejando:
+
+$$
+c_m = -\frac{m_a c_a (T_f - T_{ia}) + m_{cal} c_{cal} (T_f - T_{ia})}{m_m (T_f - T_{im})}
+$$
+
 2. Con los datos registrados en sus tablas calcule el calor específico de las muestras metálicas desconocidas para cada medición.
+
+### Primera muestra metálica
+
+$$
+c_{m1} = -\frac{(149.4)(4.182)(32.0 - 23.5) + (25.2)(0.896)(32.0 - 23.5)}{(101.9)(32.0 - 95.3)}
+$$
+
+$$
+c_{m1} = 0.853\ \text{J/g◦C}
+$$
+
+$$
+c_{m2} = -\frac{(151.0)(4.182)(31.8 - 23.3) + (25.2)(0.896)(31.8 - 23.3)}{(101.9)(31.8 - 95.0)}
+$$
+
+$$
+c_{m2} = 0.863\ \text{J/g◦C}
+$$
+
+| Ensayo | \(c_m\) (J/g◦C) |
+| ------ | ---------------: |
+| 1      | 0.853            |
+| 2      | 0.863            |
+
+### Segunda muestra metálica
+
+$$
+c_{m1} = -\frac{(153.5)(4.182)(26.5 - 23.0) + (25.2)(0.896)(26.5 - 23.0)}{(100.0)(26.5 - 95.3)}
+$$
+
+$$
+c_{m1} = 0.338\ \text{J/g◦C}
+$$
+
+$$
+c_{m2} = -\frac{(151.8)(4.182)(27.0 - 23.1) + (25.2)(0.896)(27.0 - 23.1)}{(100.0)(27.0 - 95.1)}
+$$
+
+$$
+c_{m2} = 0.376\ \text{J/g◦C}
+$$
+
+| Ensayo | \(c_m\) (J/g◦C) |
+| ------ | ---------------: |
+| 1      | 0.338            |
+| 2      | 0.376            |
 
 3. Calcule la media de los valores de calor específico obtenidos en el paso anterior (uno para cada muestra):
 
-```text
-cm = Σcmi / N
+$$
+\bar{c}_m = \frac{\sum c_{mi}}{N}
+$$
 
-cm1 =
-cm2 =
-```
+$$
+\bar{c}_{m1} = \frac{0.853 + 0.863}{2} = 0.858\ \text{J/g◦C}
+$$
+
+$$
+\bar{c}_{m2} = \frac{0.338 + 0.376}{2} = 0.357\ \text{J/g◦C}
+$$
 
 4. Calcule el error estadístico (error estándar de la media) del calor específico de cada muestra:
 
-```text
-δcm = s / √N = √[ 1 / N(N − 1) Σ(cm − cmi)^2 ]
-```
+$$
+\delta \bar{c}_m = \frac{s}{\sqrt{N}} = \sqrt{\frac{1}{N(N - 1)}\sum(\bar{c}_m - c_{mi})^2}
+$$
 
-5. Si la incertidumbre de cada medición de calor específico es igual a su error estadístico (δx = σx), reporte cada medición de la forma:
+Primera muestra metálica:
 
-```text
-⟨cm⟩ = (cm ± δcm) J/g◦C
-```
+$$
+\delta \bar{c}_{m1} = \sqrt{\frac{1}{2(2 - 1)}[(0.858 - 0.853)^2 + (0.858 - 0.863)^2]} = 0.005\ \text{J/g◦C}
+$$
+
+Segunda muestra metálica:
+
+$$
+\delta \bar{c}_{m2} = \sqrt{\frac{1}{2(2 - 1)}[(0.357 - 0.338)^2 + (0.357 - 0.376)^2]} = 0.019\ \text{J/g◦C}
+$$
+
+5. Si la incertidumbre de cada medición de calor específico es igual a su error estadístico (\(\delta x = \sigma_x\)), reporte cada medición de la forma:
+
+$$
+\langle c_m \rangle = (\bar{c}_m \pm \delta \bar{c}_m)\ \text{J/g◦C}
+$$
+
+Por tanto:
+
+$$
+\langle c_{m1} \rangle = (0.858 \pm 0.005)\ \text{J/g◦C}
+$$
+
+$$
+\langle c_{m2} \rangle = (0.357 \pm 0.019)\ \text{J/g◦C}
+$$
 
 ---
 
@@ -187,29 +281,86 @@ cm2 =
 
 - ¿Qué efecto tendría una pérdida de calor significativa en el cálculo del calor específico del cilindro metálico?
 
+  Haría que el valor calculado fuera menos confiable, porque no todo el calor cedido por el metal llegaría al agua y al calorímetro. Si el agua aumenta menos su temperatura por esa pérdida, el calor específico del metal puede quedar subestimado.
+
 - Al sumergir el cilindro metálico en el calorímetro, ¿se considera que el calor perdido por el cilindro se transfiere completamente al agua? ¿Cómo se podría minimizar la pérdida de calor al ambiente?
+
+  Idealmente sí se asume, pero en la práctica una parte se pierde al ambiente y otra es absorbida por el calorímetro. Para reducir esa pérdida se debe pasar rápido la muestra caliente, tapar el calorímetro y agitar suavemente hasta alcanzar equilibrio térmico.
 
 - ¿Cómo influye el material del calorímetro en la eficiencia de la transferencia de calor dentro del sistema?
 
-- Compare el resultado obtenido para el calor específico del metal desconocido cm con los datos teóricos proporcionados por el fabricante dados en la Tabla 5 para determinar el error porcentual %E, para cada valor de calor específico calculado.
+  Influye porque el calorímetro también absorbe calor. Si no se toma en cuenta, se atribuiría todo el intercambio térmico solo al agua y el cálculo del calor específico del metal perdería precisión.
 
-```text
-%E = |cref − cm| / cref × 100 %
-```
+- Compare el resultado obtenido para el calor específico del metal desconocido \(\bar{c}_m\) con los datos teóricos proporcionados por el fabricante dados en la Tabla 5 para determinar el error porcentual \(\%E\), para cada valor de calor específico calculado.
 
-- ¿Qué tan buena es la precisión de este experimento? Determine la incertidumbre relativa porcentual %Ip para cada valor de calor específico calculado.
+$$
+\%E = \frac{|c_{ref} - \bar{c}_m|}{c_{ref}} \times 100\%
+$$
 
-```text
-%Ip = δcm / cm × 100 %
-```
+Primera muestra metálica:
 
-| Cilindro | Material          | cref (J/g ◦C) |
-| -------- | ----------------- | ------------- |
-| A        | Zinc              | 0.390         |
-| B        | Aluminio          | 0.900         |
-| C        | Acero Inoxidable  | 0.450         |
-| D        | Cobre             | 0.390         |
-| E        | Latón             | 0.350         |
+$$
+\bar{c}_{m1} = 0.858\ \text{J/g◦C}
+$$
+
+Material esperado: aluminio.
+
+$$
+c_{ref} = 0.8953\ \text{J/g◦C}
+$$
+
+$$
+\%E_1 = \frac{|0.8953 - 0.858|}{0.8953} \times 100\% = 4.1\%
+$$
+
+Segunda muestra metálica:
+
+$$
+\bar{c}_{m2} = 0.357\ \text{J/g◦C}
+$$
+
+Material esperado: latón.
+
+$$
+c_{ref} = 0.388\ \text{J/g◦C}
+$$
+
+$$
+\%E_2 = \frac{|0.388 - 0.357|}{0.388} \times 100\% = 7.9\%
+$$
+
+| Muestra | \(\bar{c}_m\) (J/g◦C) | Material más cercano | \(c_{ref}\) (J/g◦C) | \(\%E\) |
+| ------- | ----------------------: | -------------------- | -------------------: | -------: |
+| 1       | 0.858                   | Aluminio             | 0.8953               | 4.1 %    |
+| 2       | 0.357                   | Latón                | 0.388                | 7.9 %    |
+
+- ¿Qué tan buena es la precisión de este experimento? Determine la incertidumbre relativa porcentual \(\%I_p\) para cada valor de calor específico calculado.
+
+$$
+\%I_p = \frac{\delta \bar{c}_m}{\bar{c}_m} \times 100\%
+$$
+
+Para la primera muestra:
+
+$$
+\%I_{p1} = \frac{0.005}{0.858} \times 100\% = 0.6\%
+$$
+
+Para la segunda muestra:
+
+$$
+\%I_{p2} = \frac{0.019}{0.357} \times 100\% = 5.4\%
+$$
+
+La primera muestra fue más precisa porque sus dos ensayos fueron más consistentes. La segunda muestra tuvo mayor dispersión, por eso su incertidumbre relativa fue más alta.
+
+| Cilindro | Material          | \(c_{ref}\) (J/g ◦C) |
+| -------- | ----------------- | --------------------- |
+| A        | Zinc              | 0.390                 |
+| B        | Aluminio          | 0.8953                |
+| C        | Acero Inoxidable  | 0.450                 |
+| D        | Cobre             | 0.390                 |
+| E        | Latón             | 0.388                 |
 
 **Tabla 5:** Valores de referencia para el calor específico de los metales.
 
@@ -217,6 +368,16 @@ cm2 =
 
 ## Conclusiones
 
--
--
--
+- La primera muestra obtuvo $\langle c_{m1} \rangle = (0.858 \pm 0.005)\ \text{J/g◦C}$ y se aproximó al valor de referencia del aluminio.
+- La segunda muestra obtuvo $\langle c_{m2} \rangle = (0.357 \pm 0.019)\ \text{J/g◦C}$ y se aproximó al valor de referencia del latón.
+- La primera muestra fue más precisa, con $\%I_p = 0.6\%$, mientras que la segunda tuvo mayor dispersión, con $\%I_p = 5.4\%$. Las diferencias pueden deberse a pérdidas de calor y errores al medir la temperatura de equilibrio.
+
+2)
+![[Pasted image 20260709080135.png]]
+![[Pasted image 20260709080145.png]]
+
+3)
+![[Pasted image 20260709080319.png]]
+![[Pasted image 20260709080341.png]]
+
+4)
