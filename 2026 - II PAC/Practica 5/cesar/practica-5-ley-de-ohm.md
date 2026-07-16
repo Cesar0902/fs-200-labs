@@ -230,6 +230,24 @@ $$
 \sigma_B = \frac{\sigma_y}{\sqrt{\sum x_i^2}}
 $$
 
+Sustituyendo para cada conductor:
+
+$$
+B_{nicromo} = \frac{(0,1)(2,190)+(0,2)(4,330)+(0,3)(6,520)+(0,4)(8,770)+(0,5)(11,190)}{(0,1)^2+(0,2)^2+(0,3)^2+(0,4)^2+(0,5)^2} = 22,080\ \Omega
+$$
+
+$$
+B_{constantan} = \frac{(0,1)(1,020)+(0,2)(2,050)+(0,3)(3,090)+(0,4)(4,170)+(0,5)(5,280)}{(0,1)^2+(0,2)^2+(0,3)^2+(0,4)^2+(0,5)^2} = 10,449\ \Omega
+$$
+
+$$
+B_{chromel} = \frac{(0,1)(0,133)+(0,2)(0,266)+(0,3)(0,405)+(0,4)(0,536)+(0,5)(0,674)}{(0,1)^2+(0,2)^2+(0,3)^2+(0,4)^2+(0,5)^2} = 1,344\ \Omega
+$$
+
+$$
+B_{cobre} = \frac{(0,1)(0,177)+(0,2)(0,358)+(0,3)(0,536)+(0,4)(0,720)+(0,5)(0,906)}{(0,1)^2+(0,2)^2+(0,3)^2+(0,4)^2+(0,5)^2} = 1,802\ \Omega
+$$
+
 #### Resultados
 
 | Material | B = R (Ω) | δB (Ω) | Resultado |
@@ -289,10 +307,22 @@ $$
 I = 0,5\ \text{A}
 $$
 
-Ejemplo para nicromo en \(0,20\ \text{m}\):
+Sustituyendo para la primera longitud de cada conductor:
 
 $$
-R = \frac{2,310}{0,5} = 4,620\ \Omega
+R_{nicromo} = \frac{2,310}{0,5} = 4,620\ \Omega
+$$
+
+$$
+R_{constantan} = \frac{1,100}{0,5} = 2,200\ \Omega
+$$
+
+$$
+R_{chromel} = \frac{0,170}{0,5} = 0,340\ \Omega
+$$
+
+$$
+R_{cobre} = \frac{0,201}{0,5} = 0,402\ \Omega
 $$
 
 #### Resistencias para Nicromo, Constantan y Chromel
@@ -385,7 +415,7 @@ La pendiente representa la resistencia por unidad de longitud. El modelo sin int
 
 #### Procedimiento
 
-Para el gráfico \(R\) vs. \(ℓ):
+Para el gráfico \(R\) vs. \(\ell\):
 
 $$
 R = m\ell
@@ -401,6 +431,24 @@ Y su incertidumbre:
 
 $$
 \sigma_m = \frac{\sigma_R}{\sqrt{\sum \ell_i^2}}
+$$
+
+Sustituyendo para cada conductor:
+
+$$
+m_{nicromo} = \frac{(0,20)(4,620)+(0,40)(8,920)+(0,60)(13,200)+(0,80)(17,680)+(1,00)(22,420)}{(0,20)^2+(0,40)^2+(0,60)^2+(0,80)^2+(1,00)^2} = 22,262\ \Omega/\text{m}
+$$
+
+$$
+m_{constantan} = \frac{(0,20)(2,200)+(0,40)(4,200)+(0,60)(6,180)+(0,80)(8,140)+(1,00)(10,400)}{(0,20)^2+(0,40)^2+(0,60)^2+(0,80)^2+(1,00)^2} = 10,336\ \Omega/\text{m}
+$$
+
+$$
+m_{chromel} = \frac{(0,20)(0,340)+(0,40)(0,580)+(0,60)(0,838)+(0,80)(1,120)+(1,00)(1,390)}{(0,20)^2+(0,40)^2+(0,60)^2+(0,80)^2+(1,00)^2} = 1,404\ \Omega/\text{m}
+$$
+
+$$
+m_{cobre} = \frac{(2,0)(0,402)+(4,0)(0,750)+(6,0)(1,100)+(8,0)(1,452)+(10,0)(1,814)}{(2,0)^2+(4,0)^2+(6,0)^2+(8,0)^2+(10,0)^2} = 0,1825\ \Omega/\text{m}
 $$
 
 #### Resultados
@@ -434,10 +482,22 @@ $$
 \delta \rho = A\delta m
 $$
 
-Ejemplo para nicromo:
+Sustituyendo para cada conductor:
 
 $$
-\rho = (22,262)(5,309\times 10^{-8}) = 1,182\times 10^{-6}\ \Omega\cdot\text{m}
+\rho_{nicromo} = (22,262)(5,309\times 10^{-8}) = 1,182\times 10^{-6}\ \Omega\cdot\text{m}
+$$
+
+$$
+\rho_{constantan} = (10,336)(5,309\times 10^{-8}) = 5,488\times 10^{-7}\ \Omega\cdot\text{m}
+$$
+
+$$
+\rho_{chromel} = (1,404)(5,411\times 10^{-7}) = 7,596\times 10^{-7}\ \Omega\cdot\text{m}
+$$
+
+$$
+\rho_{cobre} = (0,1825)(1,195\times 10^{-7}) = 2,181\times 10^{-8}\ \Omega\cdot\text{m}
 $$
 
 #### Resultados
@@ -477,10 +537,22 @@ $$
 \%E = \frac{|\rho_{ref} - \langle\rho\rangle|}{\rho_{ref}}\times 100\%
 $$
 
-Ejemplo para nicromo:
+Sustituyendo para cada conductor:
 
 $$
-\%E = \frac{|1,10\times 10^{-6} - 1,182\times 10^{-6}|}{1,10\times 10^{-6}}\times 100\% = 7,45\%
+\%E_{nicromo} = \frac{|1,10\times 10^{-6} - 1,182\times 10^{-6}|}{1,10\times 10^{-6}}\times 100\% = 7,45\%
+$$
+
+$$
+\%E_{constantan} = \frac{|4,90\times 10^{-7} - 5,488\times 10^{-7}|}{4,90\times 10^{-7}}\times 100\% = 12,00\%
+$$
+
+$$
+\%E_{chromel} = \frac{|6,00\times 10^{-7} - 7,596\times 10^{-7}|}{6,00\times 10^{-7}}\times 100\% = 26,61\%
+$$
+
+$$
+\%E_{cobre} = \frac{|1,68\times 10^{-8} - 2,181\times 10^{-8}|}{1,68\times 10^{-8}}\times 100\% = 29,80\%
 $$
 
 #### Resultados
