@@ -89,12 +89,12 @@ A = pi (d/2)^2
 
 ### Tabla 1. Voltaje con longitud constante
 
-| Material | 0.1 A | 0.2 A | 0.3 A | 0.4 A | 0.5 A |
-|---|---:|---:|---:|---:|---:|
-| Nicromo | | | | | |
-| Constantan | | | | | |
-| Chromel | | | | | |
-| Cobre | | | | | |
+| Material   | 0.1 A | 0.2 A | 0.3 A | 0.4 A | 0.5 A |
+| ---------- | ----: | ----: | ----: | ----: | ----: |
+| Nicromo    |       |       |       |       |       |
+| Constantan |       |       |       |       |       |
+| Chromel    |       |       |       |       |       |
+| Cobre      |       |       |       |       |       |
 
 ### Tabla 2. Voltaje con longitud variable
 
@@ -125,12 +125,12 @@ A = pi (d/2)^2
 
 ### Tabla 5. Resistividad teorica
 
-| Material | Resistividad teorica (ohm m) | Incertidumbre (ohm m) |
-|---|---:|---:|
-| Nicromo | 1.10e-6 | 0.05e-6 |
-| Constantan | 4.90e-7 | 0.10e-7 |
-| Chromel | 6.00e-7 | 0.20e-7 |
-| Cobre | 1.68e-8 | 0.01e-8 |
+| Material   | Resistividad teorica (ohm m) | Incertidumbre (ohm m) |
+| ---------- | ---------------------------: | --------------------: |
+| Nicromo    |                      1.10e-6 |               0.05e-6 |
+| Constantan |                      4.90e-7 |               0.10e-7 |
+| Chromel    |                      6.00e-7 |               0.20e-7 |
+| Cobre      |                      1.68e-8 |               0.01e-8 |
 
 ## Calculos solicitados
 
