@@ -587,14 +587,61 @@ $$
 27I_x + 233I_y = 12
 $$
 
-Resolviendo:
+Resolviendo por regla de Cramer, primero se calcula el determinante principal del sistema:
 
 $$
-I_x = 0,16106\ \text{A}
+\Delta =
+\begin{vmatrix}
+69 & 27 \\
+27 & 233
+\end{vmatrix}
+=(69)(233)-(27)(27)
 $$
 
 $$
-I_y = 0,03284\ \text{A}
+\Delta = 16077 - 729 = 15348
+$$
+
+Para calcular \(I_x\), se reemplaza la primera columna por los términos independientes:
+
+$$
+\Delta I_x =
+\begin{vmatrix}
+12 & 27 \\
+12 & 233
+\end{vmatrix}
+=(12)(233)-(27)(12)
+$$
+
+$$
+\Delta I_x = 2796 - 324 = 2472
+$$
+
+Por lo tanto:
+
+$$
+I_x = \frac{\Delta I_x}{\Delta} = \frac{2472}{15348} = 0,16106\ \text{A}
+$$
+
+Para calcular \(I_y\), se reemplaza la segunda columna por los términos independientes:
+
+$$
+\Delta I_y =
+\begin{vmatrix}
+69 & 12 \\
+27 & 12
+\end{vmatrix}
+=(69)(12)-(27)(12)
+$$
+
+$$
+\Delta I_y = 828 - 324 = 504
+$$
+
+Por lo tanto:
+
+$$
+I_y = \frac{\Delta I_y}{\Delta} = \frac{504}{15348} = 0,03284\ \text{A}
 $$
 
 Por la relación de nodo:
@@ -669,21 +716,21 @@ $$
 
 ### 1. ¿Se cumple la Ley de Conservación de la Carga en cada nodo? ¿En qué nodo se encuentra la mayor diferencia? ¿A qué cree que se deba?
 
-Sí, la Ley de Conservación de la Carga se cumple de forma aceptable. En el nodo \(b\), la corriente medida en la rama central fue \(0,1986\ \text{A}\), mientras que la suma de las corrientes de las ramas laterales fue \(0,1979\ \text{A}\). La diferencia fue de apenas \(0,0007\ \text{A}\), equivalente a \(0,7\ \text{mA}\).
+Sí, se cumple de forma aceptable. En el nodo b, la corriente medida en la rama central fue 0,1986 A y la suma de las corrientes laterales fue 0,1979 A. La diferencia fue 0,0007 A, equivalente a 0,7 mA.
 
-La mayor diferencia se observa en el nodo donde se unen las tres ramas, porque allí se acumulan los efectos de varias mediciones: la corriente de la rama izquierda, la corriente de la rama derecha y la corriente de la rama central. Además, medir corriente exige abrir el circuito e insertar el multímetro en serie; ese proceso puede cambiar ligeramente la resistencia total de la rama por la resistencia interna del instrumento, los cables, los puntos de contacto y la presión de conexión en la protoboard.
+La mayor diferencia aparece en ese nodo porque allí se comparan tres corrientes medidas. Además, al medir corriente se debe abrir el circuito y colocar el multímetro en serie, lo que puede introducir pequeñas variaciones por contactos, cables y resistencia interna del instrumento.
 
 ### 2. ¿Qué diferencias se encontraron entre las corrientes calculadas mediante las Leyes de Kirchhoff y las medidas con el multímetro? ¿Qué factores experimentales podrían explicar estas diferencias?
 
-Las corrientes experimentales fueron cercanas a las teóricas: para \(I_x\) el error fue \(1,95\%\), para \(I_y\) fue \(2,62\%\) y para \(I_z\) fue \(2,42\%\). Esto indica que el modelo de Kirchhoff describe bien el circuito real, pero no de manera perfecta porque el circuito físico no está formado por componentes ideales.
+Las corrientes experimentales fueron cercanas a las teóricas. Los errores fueron 1,95 % para Ix, 2,62 % para Iy y 2,42 % para Iz.
 
-Las diferencias pueden explicarse por la tolerancia de las resistencias de carbón, la resistencia interna de las fuentes, pequeñas pérdidas en conectores y cables, y la resistencia interna del amperímetro. También influye que el voltaje real debe comprobarse en las terminales de las resistencias y no solo en la fuente, porque una caída interna en la fuente o un mal contacto puede hacer que el voltaje efectivo del circuito sea levemente distinto. En el circuito de dos mallas, la rama central \(R_c\) es especialmente importante porque por ella circula \(I_z = I_x + I_y\); por eso cualquier variación en sus conexiones afecta simultáneamente a ambas mallas.
+Estas diferencias pueden deberse a la tolerancia de las resistencias, la resistencia interna del multímetro, pérdidas en cables y pequeños falsos contactos en la protoboard. También influye que las fuentes y componentes reales no son ideales.
 
 ### 3. Al aumentar el valor de una de las resistencias, ¿cómo se afecta la distribución de las corrientes en el circuito?
 
-Al aumentar una resistencia, la corriente de la rama o malla asociada tiende a disminuir porque, para un mismo voltaje de fuente, la Ley de Ohm exige una menor corriente cuando aumenta \(R\). En una red de dos mallas, el efecto no queda aislado en una sola rama: también cambia la corriente de la rama central porque \(I_z\) depende de la suma \(I_x + I_y\).
+Al aumentar una resistencia, disminuye la corriente de la rama o malla donde se encuentra, porque para el mismo voltaje una mayor resistencia permite menor corriente.
 
-Por ejemplo, si aumentara \(R_b\) o \(R_e\), la corriente \(I_y\) de la malla derecha disminuiría. Entonces la contribución de esa malla a \(I_z\) también bajaría y la caída de voltaje en \(R_c\) se modificaría. Como \(R_c\) pertenece a las dos ecuaciones de malla, ese cambio redistribuye los voltajes y puede alterar también la corriente de la malla izquierda. Esta redistribución es justamente lo que muestran las Leyes de Kirchhoff: las corrientes se ajustan para conservar carga en los nodos y energía en cada trayectoria cerrada.
+En un circuito de dos mallas, ese cambio también puede afectar la rama central. Por ejemplo, si aumenta Rb o Re, baja Iy y también disminuye su aporte a Iz. Por eso las corrientes se redistribuyen para conservar carga en los nodos y energía en cada malla.
 
 ---
 
