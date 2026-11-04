@@ -1,4 +1,4 @@
-# Práctica #3: Péndulo simple
+# Práctica #2: Péndulo simple
 
 **Universidad Nacional Autónoma de Honduras**  
 **Departamento de Física | UNAH-Cortés**  
@@ -232,7 +232,7 @@ Los valores de $\sin^2(\theta/2)$ se transcribieron tal como aparecen en la piza
 
 ## Cálculos
 
-### 1. Gráfico de $T$ en función de $L$
+### 1. Muestre el gráfico de $T$ en función de $L$ usando los datos de la Tabla 2. Recuerde colocar título, ejes y unidades en su gráfico
 
 Con los datos de la **Tabla 2**, se grafica el periodo $T$ en función de la longitud $L$ del péndulo.
 
@@ -254,7 +254,7 @@ $$
 
 Por lo tanto, $T$ depende de la raíz cuadrada de $L$.
 
-### 2. Linealización de los datos
+### 2. Linealice los datos anteriores y grafique
 
 Para linealizar la relación se eleva al cuadrado la ecuación del periodo:
 
@@ -294,7 +294,7 @@ $$
 T^2 = (1,766)^2 = 3,1188\ \text{s}^2
 $$
 
-### 3. Ajuste lineal para $T^2$ en función de $L$
+### 3. Muestre los procedimientos para el ajuste lineal y presente la ecuación de la recta de mejor ajuste ($T^2$ vs $L$)
 
 Según la ecuación teórica del péndulo simple:
 
