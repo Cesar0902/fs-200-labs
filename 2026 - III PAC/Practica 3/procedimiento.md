@@ -709,3 +709,9 @@ En un sistema real, la amplitud disminuye cuando las vibraciones transfieren ene
 3. Al reducir la tensión de alta a baja, la velocidad disminuyó de **6,08 a 1,25 cm/s**, un cambio de **79,46 %**, consistente cualitativamente con $v=\sqrt{T/\mu}$.
 4. El aumento de amplitud no modificó de manera apreciable la longitud de onda ni la velocidad de propagación; el indicador de energía relativa $A^2$ aumentó de **0,04 a 1,00 cm²**.
 5. La observación del punto de la cuerda evidenció un movimiento transversal oscilatorio; con amortiguamiento, la amplitud disminuyó porque parte de la energía de la onda se disipó durante su recorrido.
+
+$W=nRT\ln\left(\frac{V_{f}}{V_{i}}\right)$
+$P_{f}V_{f}\ln\left(\frac{V_{f}}{V_{i}}\right)$
+$P_{i}V_{i}\ln\left(\frac{V_{f}}{V_{i}}\right)$
+$W_{BC} (KJ)$
+
